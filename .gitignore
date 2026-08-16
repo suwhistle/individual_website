@@ -1,0 +1,13 @@
+node_modules/
+dist/
+.local-server.pid
+archive/
+output/
+tmp/
+signal-radar-auto-refresh-stage/
+individual_website/
+path-update-stage/
+public/assets/Suwhistle-Resume.pdf
+portfolio-preview.png
+.DS_Store
+Thumbs.db

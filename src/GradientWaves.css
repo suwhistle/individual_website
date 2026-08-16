@@ -1,0 +1,18 @@
+.gradient-waves-container {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+
+.gradient-waves-container canvas {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.gradient-waves-fallback {
+  background:
+    radial-gradient(ellipse at 70% 68%, rgba(145, 208, 164, .14), transparent 36%),
+    radial-gradient(ellipse at 25% 40%, rgba(36, 75, 50, .16), transparent 42%);
+}
