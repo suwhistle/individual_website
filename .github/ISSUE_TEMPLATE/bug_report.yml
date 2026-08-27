@@ -1,0 +1,24 @@
+name: 故障报告
+description: 报告网站、本地服务器或总控台问题
+title: "[Bug] "
+labels: [bug]
+body:
+  - type: textarea
+    attributes:
+      label: 问题描述
+      description: 说明发生了什么，以及期望结果。
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: 复现步骤
+      placeholder: "1. 打开…\n2. 点击…\n3. 出现…"
+    validations:
+      required: true
+  - type: input
+    attributes:
+      label: 访问地址
+      placeholder: http://127.0.0.1:4174/
+  - type: textarea
+    attributes:
+      label: 截图或日志
